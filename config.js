@@ -14,7 +14,7 @@ export const options = {
   },
 };
 const tokenRow = new SharedArray('token', function () {
-    return papaparse.parse(open('./token.csv'), {
+    return papaparse.parse(open('./data/token.csv'), {
         header: true,
         skipEmptyLines: true, 
     }).data;
